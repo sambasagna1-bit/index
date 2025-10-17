@@ -1,0 +1,140 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    
+</body>
+</html>
+
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Portfolio — Exemple sémantique</title>
+</head>
+<body>  <!-- HEADER + NAVBAR -->  <header>
+    <h1>Mon projet 1</h1>
+    <nav>
+      <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header> <main id="home">
+<section>
+  <h2>Bienvenue</h2>
+  <p>Bonjour, je suis Ibrahima — gestionnaire en informatiqu .</p>
+  <ul>
+    <li>gestion de projet</li>
+    <li>gestion de stock</li>
+    <li>création de site web</li>
+  </ul>
+  <p><a href="#work">Voir mes projets</a></p>
+</section>
+
+<!-- Section About avec vidéo et audio -->
+<section id="about">
+  <h2>À propos</h2>
+  <p>Voici une brève vidéo de présentation et un extrait audio :</p>
+  <video controls width="320">
+    <source src="C:\Users\hp\Downloads\Mia Guisse - Gauche & Droite (Clip Officiel).mp4" type="video/mp4">
+    
+  </video>
+  <br>
+  <audio controls>
+    <source src="C:\Users\hp\Downloads\Gadji Celi - Sénégal 92 (audio).mp3" type="audio/mpeg">
+    
+  </audio>
+</section>
+
+<section id="work">
+  <h2>Travaux</h2>
+  <p>Mon parcours :</p>
+
+  <article>
+    <h3>Travail en centre d'appel</h3>
+    <img src="https://cdn.futura-sciences.com/cdn-cgi/image/width=1920,quality=60,format=auto/sources/images/dossier/773/01-intro-773.jpg" alt="Image du projet 1" width="300">
+    <p>il s'agit de gérer des appel entre le client et les entreprise.</p>
+  </article>
+
+  <article>
+    <h3>travail dans un FASTFOOD</h3>
+    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRdUY6-53NESEHhJDAyfXsJigOm9_okUAsgjw&s" alt="Image du projet 2" width="300">
+    <p>ce travail consite a concocter des plats pours les clients.</p>
+  </article>
+
+  <h3>Compétences</h3>
+  <table border="1">
+    <tr>
+      <th>Compétence</th>
+      <th>Niveau</th>
+      <th>Années</th>
+    </tr>
+    <tr>
+      <td>Wordpress</td>
+      <td>Intermédiaire</td>
+      <td>4</td>
+    </tr>
+    <tr>
+      <td>comptabilité</td>
+      <td>Intermédiaire</td>
+      <td>3</td>
+    </tr>
+    <tr>
+      <td>infographie</td>
+      <td>Intermédiaire</td>
+      <td>2</td>
+    </tr>
+  </table>
+</section>
+
+<!-- Section Resume -->
+<section id="resume">
+  <h2>Résumé</h2>
+  <ol>
+    <li>2019 — Formation en informatique</li>
+    <li>2020 — Formation en gestion </li>
+    <li>2024 — obtention du diplôme de gestionnaire informatisée</li>
+    <li>2025 — STAGE a CHAIMAA GLASS </li>
+  </ol>
+  <p><a href="resume.pdf" download>Télécharger le CV</a></p>
+</section>
+
+<!-- Section Contact avec formulaire HTML -->
+<section id="contact">
+  <h2>Contact</h2>
+  <form action="/submit" method="post" enctype="multipart/form-data">
+    <label for="name">Nom complet :</label><br>
+    <input type="text" id="name" name="name" required><br><br>
+
+    <label for="email">Email :</label><br>
+    <input type="email" id="email" name="email" required><br><br>
+
+    <label for="reason">Raison du contact :</label><br>
+    <select id="reason" name="reason">
+      <option value="projet">Projet</option>
+      <option value="emploi">Offre d'emploi</option>
+      <option value="autre">Autre</option>
+    </select><br><br>
+
+    <label for="message">Message :</label><br>
+    <textarea id="message" name="message" rows="4"></textarea><br><br>
+
+    <label for="file">Fichier joint :</label><br>
+    <input type="file" id="file" name="file"><br><br>
+
+    <button type="submit">Envoyer</button>
+  </form>
+</section>
+
+  </main>  <!-- FOOTER -->  <footer>
+    <p>© 2025 Mon Projet en html- </p>
+    <a href="#home">Retour en haut</a>
+  </footer></body>
+</html>
